@@ -1,0 +1,902 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHVAULT — Premium IT Equipment Marketplace</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7e176345ec2c9092===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C5A059',
+        'on-accent': '#1B1B1D',
+        'accent-soft': '#FFEFD7',
+        'charcoal': '#18181B',
+        'on-charcoal': '#F3F0F2',
+        'obsidian': '#131315',
+        'on-obsidian': '#E5E1E4',
+        'success': '#1B6B44',
+        'on-success': '#FFFFFF',
+        'warning': '#8F5A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B1B1E',
+        'light-on-primary-container': '#858387',
+        'light-secondary': '#775A19',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED488',
+        'light-on-secondary-container': '#785A1A',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1D1B16',
+        'light-on-tertiary-container': '#88837C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FB',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FCF8FB',
+        'light-surface-dim': '#DCD9DC',
+        'light-surface-bright': '#FCF8FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F5',
+        'light-surface-container': '#F0EDF0',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E5E1E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E4E1E7',
+        'light-on-surface-variant': '#47464B',
+        'light-outline': '#77767B',
+        'light-outline-variant': '#C8C5CB',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F3F0F2',
+        'light-inverse-primary': '#C8C5CA',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#C8C5CA',
+        'dark-on-primary': '#303033',
+        'dark-primary-container': '#18181B',
+        'dark-on-primary-container': '#828184',
+        'dark-secondary': '#E9C176',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#604403',
+        'dark-on-secondary-container': '#DAB36A',
+        'dark-tertiary': '#CBC6BD',
+        'dark-on-tertiary': '#33302A',
+        'dark-tertiary-container': '#1A1813',
+        'dark-on-tertiary-container': '#85817A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131315',
+        'dark-on-background': '#E5E1E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393B',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#201F21',
+        'dark-surface-container-high': '#2A2A2C',
+        'dark-surface-container-highest': '#353437',
+        'dark-on-surface': '#E5E1E4',
+        'dark-surface-variant': '#47464B',
+        'dark-on-surface-variant': '#C8C5CB',
+        'dark-outline': '#919095',
+        'dark-outline-variant': '#47464B',
+        'dark-inverse-surface': '#E5E1E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#5F5E61',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-obsidian text-on-obsidian border-b border-dark-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="shrink-0">
+            <rect x="1" y="1" width="30" height="30" rx="6" fill="#18181B" stroke="#C5A059" stroke-width="1.5"></rect>
+            <path d="M9 11H23M16 11V22M11.5 22H20.5" stroke="#E5E1E4" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="23" cy="11" r="1.5" fill="#C5A059"></circle>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-display text-title-lg text-on-obsidian tracking-wider" data-design-text-token="title-lg">TECHVAULT</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation & Categories Dropdown -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <div class="relative" id="categories-menu-wrapper">
+            <button id="categories-menu-btn" type="button" aria-expanded="false" aria-controls="categories-dropdown" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-obsidian hover:text-accent transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm px-gutter-xs py-gutter-xs">
+              <span data-design-text-token="label-lg">Categories</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="categories-dropdown" class="hidden absolute left-0 top-full mt-gutter-sm w-[560px] rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-xl p-gutter-lg z-50">
+              <div class="flex items-center justify-between pb-gutter-sm mb-gutter-md border-b border-light-outline-variant">
+                <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Hardware Categories</span>
+                <a href="#categories" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-sm">View All 12</a>
+              </div>
+              <div class="grid grid-cols-2 gap-gutter-xs">
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Laptops &amp; Notebooks</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Desktop Computers</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Servers &amp; Workstations</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Monitors &amp; Displays</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Printers &amp; Scanners</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Networking Equipment</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Storage Devices</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Computer Accessories</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Graphics Cards</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Processors &amp; Components</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">UPS &amp; Power Solutions</a>
+                <a href="#categories" class="px-gutter-sm py-gutter-sm rounded-sm font-body text-body-sm text-light-on-surface hover:bg-light-surface-container-low transition-colors">Other IT Equipment</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#featured" class="font-label text-label-lg text-on-obsidian hover:text-accent transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">Buy Equipment</a>
+          <a href="#how-it-works" class="font-label text-label-lg text-dark-on-surface-variant hover:text-on-obsidian transition-colors duration-state-change whitespace-nowrap" data-design-text-token="label-lg">How It Works</a>
+        </nav>
+
+        <!-- Search Bar with Product Suggestions -->
+        <div class="hidden md:block flex-1 max-w-md relative">
+          <form id="nav-search-form" data-component-id="searchbar-with-suggestions" data-component-type="searchbar" data-component-variant="with-suggestions" role="search" class="relative w-full">
+            <div class="flex items-center w-full rounded bg-dark-surface-container border border-dark-outline-variant px-gutter-md py-2 focus-within:border-accent transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-dark-outline mr-gutter-sm text-title-lg" aria-hidden="true">search</span>
+              <input id="nav-search-input" type="search" aria-label="Search equipment, brands, or model numbers" placeholder="Search Dell PowerEdge, RTX 4090, Cisco..." role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="nav-search-suggestions" autocomplete="off" class="w-full bg-transparent border-none p-0 font-body text-body-md text-on-obsidian placeholder:text-dark-outline focus:ring-0">
+              <button type="submit" aria-label="Submit search" class="ml-gutter-sm px-gutter-sm py-gutter-xs rounded-sm bg-accent text-on-accent font-label text-label-sm hover:bg-dark-secondary transition-colors">
+                <span data-design-text-token="label-sm">Search</span>
+              </button>
+            </div>
+            <ul id="nav-search-suggestions" role="listbox" aria-label="Search suggestions" class="hidden absolute left-0 right-0 top-full mt-gutter-xs rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-xl divide-y divide-light-outline-variant overflow-hidden z-50"></ul>
+          </form>
+        </div>
+
+        <!-- Global Header Actions -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <a href="#sell-cta" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-accent text-on-accent font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-dark-secondary whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-md">Sell Your Equipment</span>
+          </a>
+          <a href="#account" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded border border-dark-outline-variant text-on-obsidian font-label text-label-md transition-colors duration-state-change hover:border-accent hover:text-accent whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span data-design-text-token="label-md">Login / Register</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="relative bg-obsidian text-on-obsidian overflow-hidden border-b border-dark-outline-variant">
+        <div class="max-w-[1320px] mx-auto px-page-margin py-section-sm lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg z-10">
+            <span class="font-mono text-mono-sm text-accent uppercase tracking-widest" data-design-text-token="mono-sm">Enterprise &amp; Studio Hardware Exchange</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-obsidian text-balance">PREMIUM TECHNOLOGY. SMARTER MARKETPLACE.</h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">Discover, buy and sell premium IT equipment in one trusted marketplace.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#featured" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent text-on-accent font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <span data-design-text-token="label-lg">Explore Equipment</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#sell-cta" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-dark-outline-variant bg-charcoal text-on-charcoal font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
+                <span data-design-text-token="label-lg">Sell Your Equipment</span>
+              </a>
+            </div>
+
+            <!-- Marketplace Metrics Strip -->
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-lg border-t border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-on-obsidian tabular-nums" data-design-text-token="headline-md">4,820+</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Verified Listings</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-accent tabular-nums" data-design-text-token="headline-md">99.4%</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Escrow Fulfillment</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-headline text-headline-md text-on-obsidian tabular-nums" data-design-text-token="headline-md">48 hr</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Diagnostic Audit</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="relative rounded-lg overflow-hidden border border-dark-outline-variant bg-charcoal">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDmSymXG35LEwqgYl1W4-OFVdu_22DD07G44I9dlW39PKLdxcLzIktPpUNRbKlI3fk_RbD_xP8IaPJ9i_YeeeuHjQNEd4LfvUbZDEYqGExIvwle1jFgWJKauMnYiqjgIHJ3G3LOYUl7NwXp7jIoLdUnpFPmjy4Rf57JTSqzRKz6ld6fAWrxKTh_lc8xui1EaCFQfgRclYzVfZ-M2bZHX3vGgv0HXNgzqstvfm0-C36ljNyZfOwY1vg2g" alt="Matte-black precision workstation, flagship aluminum laptop, and enterprise rackmount server" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="a68e19406f075c23===../../images/hero_techvault.jpg">
+              <div class="px-gutter-lg py-gutter-md bg-charcoal border-t border-dark-outline-variant flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-accent text-title-md" aria-hidden="true">verified</span>
+                  <span class="font-label text-label-md text-on-charcoal" data-design-text-token="label-md">Serial-Verified Enterprise Hardware</span>
+                </div>
+                <span class="font-mono text-mono-sm text-dark-on-surface-variant" data-design-text-token="mono-sm">ZURICH · LONDON · NYC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured IT Equipment -->
+      <section id="featured" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Curated Selection · Sample Listings</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">Featured IT Equipment</h2>
+            </div>
+            <a href="#recent" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-secondary transition-colors">
+              <span data-design-text-token="label-lg">Browse All Marketplace</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Featured Card 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-accent">
+              <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQle7icOQvxIV3QGbL5gyRqphOlp1UJCSz8Al2xEfVHdveADHvVrI7C6t9O7cRk7cnAs5qPQ3nY78iPu8xU0Mt8L3zd1hkGg4sOx6eLq33St4N7x8k4gYxHQRAAIr4jSA4J2N55DP8LYFsp-7usbSMbqAldKGHFBVkwUDjokVLGJEU0qqw0VAfHiWcWjWvD0li9Z4NCGvIdeUliclX4Tjg3aR8EX4OapFFNZvE_MRRsIH2grdv8ZIF8pk" alt="MacBook Pro 16-inch M3 Max Space Black" class="w-full h-full object-cover" data-stitch-original-src="809c113d9b57da0c===../../images/prod_macbook_m3.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 px-gutter-sm py-gutter-xs rounded-sm bg-charcoal text-accent font-label text-label-sm uppercase tracking-wider"><span data-design-text-token="label-sm">Featured</span></span>
+                <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant" data-design-text-token="label-sm">Refurbished</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-outline uppercase" data-design-text-token="mono-sm">Apple · MRW33LL/A</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">MacBook Pro 16&#34; M3 Max 128GB</h3>
+                </header>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Zurich, CH · Alpine Studio Supply</p>
+                <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">Posted Dec 2, 2026</span>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md bg-light-surface-container-lowest">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$3,850</span>
+                <a href="#recent" class="font-label text-label-md text-light-secondary group-hover:underline" data-design-text-token="label-md">View Listing</a>
+              </footer>
+            </article>
+
+            <!-- Featured Card 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-accent">
+              <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrApUo6v-N0yPgSZ1ZZOAwP6IkWeVZ_lM2g7DG5gc8IDPLPvDM-1bUHuIEq5kqK0m4jqaofEHYgdvyl-s-B8-ibBiNbe2pbsg8bHbAFUm43xc-Y5D0z8YJCUCto1iS2_b539KMNEO2y7b6asrzVm6-1DVuqgsjzqbC4ytv-jycdjYGn9Oo_lGyImIQqWqIcpQuv-OhvcROS8BMbwjOqklosKaPH9y4SLM-HjhFpO0uEVuQM8NYvRZEdgQWIz" alt="Dell PowerEdge R750xs 2U Rackmount Server" class="w-full h-full object-cover" data-stitch-original-src="e9e634adf5cd9618===../../images/prod_server_r750.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 px-gutter-sm py-gutter-xs rounded-sm bg-charcoal text-accent font-label text-label-sm uppercase tracking-wider"><span data-design-text-token="label-sm">Featured</span></span>
+                <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-sm bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">New</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-outline uppercase" data-design-text-token="mono-sm">Dell EMC · PER750XS-256G</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">PowerEdge R750xs Dual Xeon Server</h3>
+                </header>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Frankfurt, DE · Nordic Compute AG</p>
+                <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">Posted Dec 1, 2026</span>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md bg-light-surface-container-lowest">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$6,400</span>
+                <a href="#recent" class="font-label text-label-md text-light-secondary group-hover:underline" data-design-text-token="label-md">View Listing</a>
+              </footer>
+            </article>
+
+            <!-- Featured Card 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-accent">
+              <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJny_8GhP8vEtuUqxcrglmCG_efAW8BO7iE8WZNywaTinwX_wKVp7vf_A2rkg1nSvPQHRNddD_ft1mgYosNQfIH5d5PLoPH2OpIX-j_qCVy6LRwW_tNxyb9xWQZ23vs_ML_Q6lW7SJoS7B0cLy4yn5mKzGL6s_-GlXfINXmJv4FheprgPdNtxLSG_iYWVIj9ZMd4uEf02S6pjA0DziflLdwQSAWfY6mKdPuEK8j_eMdPzDrTpave2-" alt="NVIDIA RTX 4090 Founders Edition Workstation GPU" class="w-full h-full object-cover" data-stitch-original-src="6b33dd095a90eeb0===../../images/prod_rtx_4090.jpg">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 left-3 px-gutter-sm py-gutter-xs rounded-sm bg-charcoal text-accent font-label text-label-sm uppercase tracking-wider"><span data-design-text-token="label-sm">Featured</span></span>
+                <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant" data-design-text-token="label-sm">Used</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-outline uppercase" data-design-text-token="mono-sm">NVIDIA · 900-1G136-2530</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">RTX 4090 Founders Edition 24GB</h3>
+                </header>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">London, UK · Meridian Render Labs</p>
+                <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">Posted Nov 30, 2026</span>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md bg-light-surface-container-lowest">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$1,690</span>
+                <a href="#recent" class="font-label text-label-md text-light-secondary group-hover:underline" data-design-text-token="label-md">View Listing</a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Categories (All 12 Categories) -->
+      <section id="categories" class="py-section-sm lg:py-section-lg bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-wider" data-design-text-token="mono-sm">12 Specialized Hardware Verticals</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">Popular Categories</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">laptop_mac</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Laptops &amp; Notebooks</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">842 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">desktop_windows</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Desktop Computers</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">318 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">dns</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Servers &amp; Workstations</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">514 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">monitor</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Monitors &amp; Displays</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">406 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">print</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Printers &amp; Scanners</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">189 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">router</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Networking Equipment</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">623 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">hard_drive</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Storage Devices</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">477 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">keyboard</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Computer Accessories</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">351 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">memory</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Graphics Cards</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">294 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">developer_board</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Processors &amp; Components</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">385 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">battery_charging_full</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">UPS &amp; Power Solutions</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">164 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <a href="#recent" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex items-center justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-card-hover hover:border-accent">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">devices_other</span>
+                <div class="flex flex-col">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Other IT Equipment</h3>
+                  <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">157 Listings</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline group-hover:text-light-secondary transition-colors" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recently Listed Products -->
+      <section id="recent" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Just Arrived · Demo Inventory</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">Recently Listed Equipment</h2>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" data-filter="all" class="recent-filter-btn px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-md">All</button>
+              <button type="button" data-filter="New" class="recent-filter-btn px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-accent">New</button>
+              <button type="button" data-filter="Refurbished" class="recent-filter-btn px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-accent">Refurbished</button>
+              <button type="button" data-filter="Used" class="recent-filter-btn px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-accent">Used</button>
+            </div>
+          </div>
+
+          <div id="recent-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Recent Card 1 -->
+            <article data-condition="Refurbished" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="recent-card group h-full flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-accent">
+              <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQfhtixn4Z2lr91QW8PTGmB_rxklapfkorysW9N9oYBQ8VYrzHr0v51X6QSp8Gxht-9bzYkEWJ18tjL18WF-Nwd0boP7zi598xYlQqC2LwPk8edwFehvWuShLmgjgSiHSy6IQ94ClNoTgR44Qe0lY6w7Hf15lRu25_tVPXyl8io_vmrti50JCjyDDrAlDKCQq__VjOXhzapUSJaazXXJOIIekqpMqZsz0cYyoyFDQn_VxX5CUPCGafvO3m" alt="Apple Pro Display XDR 32-inch 6K Nano-Texture" class="w-full h-full object-cover" data-stitch-original-src="4e5f9fa7db1f6b42===../../images/prod_pro_display.jpg">
+                <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant" data-design-text-token="label-sm">Refurbished</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-outline uppercase" data-design-text-token="mono-sm">Apple · MWPE2LL/A</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">Pro Display XDR 32&#34; 6K Nano</h3>
+                </header>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Amsterdam, NL · Framehouse Post</p>
+                <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">Posted Dec 2, 2026</span>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$4,150</span>
+                <span class="font-label text-label-md text-light-secondary group-hover:underline" data-design-text-token="label-md">Inspect Specs</span>
+              </footer>
+            </article>
+
+            <!-- Recent Card 2 -->
+            <article data-condition="New" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="recent-card group h-full flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-accent">
+              <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_EBEHFodBTHn9OHE3HTAEQu6wApfEs9LJRY9aKgTsXBsmk_VGBf2CHvpeJDYfYeHBBndsbkQDFVO1EsZ7m4xe9BL_OCe9g1BxYQJ0LKk3cD_vVHQlogjnqVhihLOj3zCPMexS5z6fAdlfYcySW8QSfTWCxZFIhPo1UK3LkQep-_840AZCF0DZX-sK59BNFn_4rqhs17ImJtEM9jnk54Z6ttrZb_NUpGD-TRom3epEh9tsKoGUkSlPuSYa6g" alt="Cisco Catalyst 9300 48-Port PoE+ Switch" class="w-full h-full object-cover" data-stitch-original-src="6b6b6eb52a9be039===../../images/prod_cisco_switch.jpg">
+                <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-sm bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">New</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-outline uppercase" data-design-text-token="mono-sm">Cisco · C9300-48UXM-A</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">Catalyst 9300 48-Port UPOE</h3>
+                </header>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">New York, US · CoreFabric Systems</p>
+                <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">Posted Dec 2, 2026</span>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$5,290</span>
+                <span class="font-label text-label-md text-light-secondary group-hover:underline" data-design-text-token="label-md">Inspect Specs</span>
+              </footer>
+            </article>
+
+            <!-- Recent Card 3 -->
+            <article data-condition="Used" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="recent-card group h-full flex flex-col justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden transition-transform duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-accent">
+              <div class="relative aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDglXZ00BhywXQAInl0myh1Z08DKaNvrz-8JfbsWyAdoYd6dV32PXadm3enUHFNhUFPtedxUlxEmFHUjrLnJ5NEUkBLHu3NwEw9zBOB4hXxhdWBMcwzZ9NRgAMh08Y4pvptdwCToYCyK_gh9yVxTjbIVd2WFhXAPMTr6QPwagXrfDxlrJQnDQ97oRQBXWo6iYn2AHUx76XFhlbRqEkfp__BJGN_Nq4QQzafHBvzXMhCllYa3Zc_FwgZnqr8" alt="Lenovo ThinkStation P620 Threadripper Pro Workstation" class="w-full h-full object-cover" data-stitch-original-src="075d1413082ff244===../../images/prod_thinkstation.jpg">
+                <span class="absolute top-3 right-3 px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm border border-light-outline-variant" data-design-text-token="label-sm">Used</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-outline uppercase" data-design-text-token="mono-sm">Lenovo · 30E000Q4US</span>
+                  <h3 class="font-headline text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">ThinkStation P620 Threadripper</h3>
+                </header>
+                <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Toronto, CA · Boreal Architecture</p>
+                <span class="font-mono text-mono-sm text-light-outline tabular-nums" data-design-text-token="mono-sm">Posted Dec 1, 2026</span>
+              </div>
+              <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                <span class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">$4,450</span>
+                <span class="font-label text-label-md text-light-secondary group-hover:underline" data-design-text-token="label-md">Inspect Specs</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Top-Rated Sellers -->
+      <section class="py-section-sm lg:py-section-lg bg-charcoal text-on-charcoal border-y border-dark-outline-variant">
+        <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-accent uppercase tracking-wider" data-design-text-token="mono-sm">Audited Enterprise &amp; Studio Partners</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-on-charcoal" data-design-text-token="display-md">Top-Rated Sellers</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-obsidian border border-dark-outline-variant hover:border-accent transition-colors">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-title-md text-on-obsidian" data-design-text-token="title-md">Nordic Compute AG</h3>
+                  <span class="font-mono text-mono-sm text-accent tabular-nums" data-design-text-token="mono-sm">4.98 ★</span>
+                </div>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Frankfurt · Enterprise Servers</p>
+              </div>
+              <span class="font-mono text-mono-sm text-dark-outline tabular-nums" data-design-text-token="mono-sm">142 Verified Sales</span>
+            </div>
+
+            <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-obsidian border border-dark-outline-variant hover:border-accent transition-colors">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-title-md text-on-obsidian" data-design-text-token="title-md">Alpine Studio Supply</h3>
+                  <span class="font-mono text-mono-sm text-accent tabular-nums" data-design-text-token="mono-sm">4.96 ★</span>
+                </div>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Zurich · Apple &amp; Workstations</p>
+              </div>
+              <span class="font-mono text-mono-sm text-dark-outline tabular-nums" data-design-text-token="mono-sm">98 Verified Sales</span>
+            </div>
+
+            <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-obsidian border border-dark-outline-variant hover:border-accent transition-colors">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-title-md text-on-obsidian" data-design-text-token="title-md">CoreFabric Systems</h3>
+                  <span class="font-mono text-mono-sm text-accent tabular-nums" data-design-text-token="mono-sm">4.95 ★</span>
+                </div>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">New York · Cisco &amp; Fiber</p>
+              </div>
+              <span class="font-mono text-mono-sm text-dark-outline tabular-nums" data-design-text-token="mono-sm">216 Verified Sales</span>
+            </div>
+
+            <div data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-obsidian border border-dark-outline-variant hover:border-accent transition-colors">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <h3 class="font-headline text-title-md text-on-obsidian" data-design-text-token="title-md">Meridian Render</h3>
+                  <span class="font-mono text-mono-sm text-accent tabular-nums" data-design-text-token="mono-sm">4.92 ★</span>
+                </div>
+                <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">London · GPUs &amp; Clusters</p>
+              </div>
+              <span class="font-mono text-mono-sm text-dark-outline tabular-nums" data-design-text-token="mono-sm">74 Verified Sales</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How It Works & Trust and Safety -->
+      <section id="how-it-works" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Streamlined Workflow</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">How TECHVAULT Works</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0" aria-hidden="true">post_add</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Publish Verified Equipment</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Submit model numbers, serial diagnostics, and studio photos through our multi-step listing flow.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0" aria-hidden="true">forum</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Direct Seller Inquiry</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Inspect full technical specs and message vetted sellers directly via TECHVAULT or WhatsApp.</p>
+                </div>
+              </div>
+
+              <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0" aria-hidden="true">local_shipping</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Insured Dispatch</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Track insured freight delivery and confirm hardware condition before final settlement.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Enterprise Assurance</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface" data-design-text-token="display-md">Trust &amp; Safety</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-stretch">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">verified_user</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Identity &amp; KYB Checks</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Business and individual sellers undergo identity verification before publishing listings.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">qr_code_scanner</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Serial Screening</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hardware serial numbers are cross-checked against manufacturer and enterprise loss registries.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">shield_lock</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Escrow Protection</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Buyer funds remain protected until equipment arrives and passes initial power-on inspection.</p>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-sm p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">gavel</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Moderated Exchange</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dedicated admin moderation reviews flagged listings and enforces strict hardware accuracy.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sell Equipment CTA Band -->
+      <section id="sell-cta" class="py-section-sm bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-[1320px] mx-auto px-page-margin">
+          <div class="rounded-lg bg-obsidian text-on-obsidian p-gutter-xl lg:p-section-sm border border-dark-outline-variant flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-mono text-mono-sm text-accent uppercase tracking-wider" data-design-text-token="mono-sm">Recover Capital on Idle Infrastructure</span>
+              <h2 class="font-display text-display-md-mobile md:text-display-md text-on-obsidian text-balance" data-design-text-token="display-md">Turn surplus enterprise hardware into liquidity.</h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Publish individual workstations or bulk server racks in minutes with draft saving, live preview, and full listing management.</p>
+            </div>
+            <a href="#top" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-accent text-on-accent font-label text-label-lg hover:bg-dark-secondary transition-colors shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+              <span data-design-text-token="label-lg">Post Equipment Ad</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="bg-obsidian text-on-obsidian border-t border-dark-outline-variant">
+      <div class="max-w-[1320px] mx-auto px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="font-display text-title-lg text-on-obsidian tracking-wider" data-design-text-token="title-lg">TECHVAULT</span>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+            International luxury IT equipment marketplace for enterprises, studios, and hardware specialists.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-accent uppercase tracking-wider" data-design-text-token="label-md">Marketplace</span>
+          <a href="#featured" class="font-body text-body-sm text-dark-on-surface-variant hover:text-on-obsidian">Buy Equipment</a>
+          <a href="#sell-cta" class="font-body text-body-sm text-dark-on-surface-variant hover:text-on-obsidian">Sell Your Equipment</a>
+          <a href="#categories" class="font-body text-body-sm text-dark-on-surface-variant hover:text-on-obsidian">All 12 Categories</a>
+          <a href="#how-it-works" class="font-body text-body-sm text-dark-on-surface-variant hover:text-on-obsidian">Trust &amp; Verification</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-accent uppercase tracking-wider" data-design-text-token="label-md">Accounts</span>
+          <a href="#account" class="font-body text-body-sm text-dark-on-surface-variant hover:text-on-obsidian">Login / Register</a>
+          <a href="#account" class="font-body text-body-sm text-dark-on-surface-variant hover:text-on-obsidian">Seller Dashboard</a>
+          <a href="#account" class="font-body text-body-sm text-dark-on-surface-variant hover:text-on-obsidian">Saved Watchlist</a>
+          <a href="#account" class="font-body text-body-sm text-dark-on-surface-variant hover:text-on-obsidian">Admin Moderation</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-accent uppercase tracking-wider" data-design-text-token="label-md">Contact &amp; Legal</span>
+          <span class="font-mono text-mono-sm text-dark-on-surface-variant" data-design-text-token="mono-sm">concierge@techvault.io</span>
+          <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Zurich · London · New York</span>
+          <span class="font-body text-body-sm text-dark-outline" data-design-text-token="body-sm">© 2026 TECHVAULT Exchange</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var catalog = [
+        { title: 'MacBook Pro 16" M3 Max 128GB', category: 'Laptops & Notebooks', brand: 'Apple' },
+        { title: 'PowerEdge R750xs Dual Xeon 256GB', category: 'Servers & Workstations', brand: 'Dell EMC' },
+        { title: 'RTX 4090 Founders Edition 24GB', category: 'Graphics Cards', brand: 'NVIDIA' },
+        { title: 'Pro Display XDR 32" 6K Nano-Texture', category: 'Monitors & Displays', brand: 'Apple' },
+        { title: 'Catalyst 9300 48-Port UPOE Switch', category: 'Networking Equipment', brand: 'Cisco' },
+        { title: 'ThinkStation P620 Threadripper PRO', category: 'Servers & Workstations', brand: 'Lenovo' }
+      ];
+
+      var searchInput = document.getElementById('nav-search-input');
+      var suggestionsBox = document.getElementById('nav-search-suggestions');
+      var catBtn = document.getElementById('categories-menu-btn');
+      var catDropdown = document.getElementById('categories-dropdown');
+
+      if (catBtn && catDropdown) {
+        catBtn.addEventListener('click', function () {
+          var isOpen = !catDropdown.classList.contains('hidden');
+          catDropdown.classList.toggle('hidden', isOpen);
+          catBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+
+        document.addEventListener('click', function (e) {
+          var wrapper = document.getElementById('categories-menu-wrapper');
+          if (wrapper && !wrapper.contains(e.target)) {
+            catDropdown.classList.add('hidden');
+            catBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      if (searchInput && suggestionsBox) {
+        function renderSuggestions(query) {
+          var q = query.trim().toLowerCase();
+          var matches = catalog.filter(function (item) {
+            return !q || item.title.toLowerCase().indexOf(q) !== -1 || item.brand.toLowerCase().indexOf(q) !== -1 || item.category.toLowerCase().indexOf(q) !== -1;
+          });
+          suggestionsBox.innerHTML = '';
+          if (matches.length === 0) {
+            suggestionsBox.classList.add('hidden');
+            searchInput.setAttribute('aria-expanded', 'false');
+            return;
+          }
+          matches.forEach(function (item) {
+            var li = document.createElement('li');
+            li.setAttribute('role', 'option');
+            li.className = 'px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm hover:bg-light-surface-container-low cursor-pointer';
+            var titleSpan = document.createElement('span');
+            titleSpan.className = 'font-body text-body-md text-light-on-surface';
+            titleSpan.textContent = item.title;
+            var catSpan = document.createElement('span');
+            catSpan.className = 'font-mono text-mono-sm text-light-outline';
+            catSpan.textContent = item.category;
+            li.appendChild(titleSpan);
+            li.appendChild(catSpan);
+            li.addEventListener('click', function () {
+              searchInput.value = item.title;
+              suggestionsBox.classList.add('hidden');
+              searchInput.setAttribute('aria-expanded', 'false');
+            });
+            suggestionsBox.appendChild(li);
+          });
+          suggestionsBox.classList.remove('hidden');
+          searchInput.setAttribute('aria-expanded', 'true');
+        }
+
+        searchInput.addEventListener('focus', function () {
+          renderSuggestions(searchInput.value);
+        });
+        searchInput.addEventListener('input', function () {
+          renderSuggestions(searchInput.value);
+        });
+        document.addEventListener('click', function (e) {
+          var form = document.getElementById('nav-search-form');
+          if (form && !form.contains(e.target)) {
+            suggestionsBox.classList.add('hidden');
+            searchInput.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var filterBtns = document.querySelectorAll('.recent-filter-btn');
+      var recentCards = document.querySelectorAll('.recent-card');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.className = 'recent-filter-btn px-gutter-md py-gutter-xs rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-md hover:border-accent';
+          });
+          btn.className = 'recent-filter-btn px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-md';
+          recentCards.forEach(function (card) {
+            var cond = card.getAttribute('data-condition');
+            if (filter === 'all' || cond === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

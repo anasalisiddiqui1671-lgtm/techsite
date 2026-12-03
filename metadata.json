@@ -1,0 +1,6 @@
+{
+  "name": "TECHVAULT",
+  "description": "International luxury IT equipment marketplace for enterprises, studios, and hardware specialists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
