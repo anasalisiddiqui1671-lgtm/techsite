@@ -30,18 +30,16 @@ Open `http://localhost:3000` in your browser.
 
 ## Screenshots
 
-Run `npm run screenshots` (see [`SETUP.md`](./SETUP.md#step-3-capture-website-screenshots-for-github)) to generate live PNG screenshots in `docs/screenshots/`, then uncomment the preview links below before pushing to GitHub:
-
-<!--
 ### Homepage & Hero (Pakistan Region)
 ![TECHVAULT Pakistan Hero](docs/screenshots/01-hero-pakistan.png)
 
-### Featured Equipment & 12 Categories
+### Featured Equipment & Popular Categories
 ![TECHVAULT Featured & Categories](docs/screenshots/02-featured-and-categories.png)
 
 ### Hardware Inspection, WhatsApp Concierge & COD/Escrow Checkout
 ![TECHVAULT Inspection & Checkout](docs/screenshots/03-inspection-escrow-modal.png)
--->
+
+> To regenerate screenshots directly from your local running build at any time, run `npm run screenshots` (see [`SETUP.md`](./SETUP.md#step-3-capture-website-screenshots-for-github)).
 
 ## Pakistan Concierge Contact
 

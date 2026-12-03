@@ -54,32 +54,20 @@ npm run build
 
 ---
 
-## Step 3: Capture Website Screenshots for GitHub
+## Step 3: Website Screenshots for GitHub (Included)
 
-To display real screenshots of your website in `README.md` on GitHub:
+Three 16:9 screenshots are already included in `docs/screenshots/` and embedded in `README.md`:
+- `docs/screenshots/01-hero-pakistan.png`
+- `docs/screenshots/02-featured-and-categories.png`
+- `docs/screenshots/03-inspection-escrow-modal.png`
 
-### Option A — Automated Screenshot Capture (Recommended)
-
-Run Playwright once (without adding it to your app bundle) to build and capture desktop screenshots automatically into `docs/screenshots/`:
+If you modify the UI and want to regenerate fresh screenshots directly from your local running build:
 
 ```bash
 npm install --no-save playwright
 npx playwright install chromium
 npm run screenshots
 ```
-
-This creates three PNG files inside `docs/screenshots/`:
-- `docs/screenshots/01-hero-pakistan.png`
-- `docs/screenshots/02-featured-and-categories.png`
-- `docs/screenshots/03-inspection-escrow-modal.png`
-
-### Option B — Manual Browser Screenshots
-
-1. Open `http://localhost:3000` in Chrome or Edge at `1440px` width.
-2. Take screenshots of the hero section, equipment catalog, and inspection modal.
-3. Save them inside `docs/screenshots/` using the filenames above.
-
-4. Once the PNG files are saved in `docs/screenshots/`, open `README.md` and uncomment the image lines under the **Screenshots** section so GitHub displays them automatically.
 
 ---
 
